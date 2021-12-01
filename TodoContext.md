@@ -33,5 +33,6 @@ create component와 item toggle & remove에 사용된다.
 item을 생성했을 때, nextId를 어떻게 할 지에 대한 방법은 2가지 정도 떠올랐다.
 1. reducer가 알아서 id를 넣어주고 최신화하는 방법
 2. create component가 직접 id를 넣어주고 nextId를 최신화하는 방법
+
 코드 맥락 상 1번이 자연스럽지만, 우선 context를 많이 써보자는 의미로 2번의 방법을 선택했다.  
 (변덕스럽게 바꿀 수도 있다..)
